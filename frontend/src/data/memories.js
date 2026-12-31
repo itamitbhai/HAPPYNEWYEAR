@@ -13,9 +13,10 @@
  * art: the painting shown until a photo exists
  *      (moonrise, paperplane, rain, lights, sea, meadow)
  */
+
 export const memories = [
   {
-    photo: 'photo-1',
+    photo: "photo-1",
     caption: "Some moments don't need a reason to be remembered.",
     focus: '50% 40%',
     art: 'moonrise',
